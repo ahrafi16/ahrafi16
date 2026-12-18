@@ -48,6 +48,13 @@ contact     : anjumhossainrafi16@gmail.com
 
 [![My Skills](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
 
+**☁️ Salesforce Development**
+
+![Apex](https://img.shields.io/badge/Apex-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![SOQL](https://img.shields.io/badge/SOQL-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Triggers](https://img.shields.io/badge/Triggers-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![LWC](https://img.shields.io/badge/LWC-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+
 **🔧 Tools & Workflow**
 
 [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,postman)](https://skillicons.dev)
